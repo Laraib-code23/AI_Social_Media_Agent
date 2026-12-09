@@ -21,4 +21,4 @@ An automated, human-in-the-loop social media content workflow built in **n8n** f
 
 1. Import `workflow.json` into **n8n** and attach your **Google Gemini**, **OpenAI**, **Gmail**, and **Google Sheets** credentials.
 2. Confirm **Barakah Bakes Content Calendar** (`Sheet1`) has columns `post_at`, `platform`, `text`, `image`, and `status`.
-3. **2-Minute Demo Video:** *[Add your 2-minute Google Drive or YouTube Unlisted link here]*
+3. **2-Minute Demo Video:** https://www.loom.com/share/dba5632ae84a4ed3ba50b6971503afa4
