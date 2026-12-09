@@ -1,0 +1,29 @@
+{
+  "total_drafts": 3,
+  "passed": 3,
+  "failed": 0,
+  "estimated_extra_ai_cost_usd": 0.0,
+  "details": [
+    {
+      "idea": "Winter evening chai & flaky khasta tikiya box in Hyderabad",
+      "platform": "X",
+      "char_count": 143,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "idea": "Winter evening chai & flaky khasta tikiya box in Hyderabad",
+      "platform": "Instagram",
+      "char_count": 203,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "idea": "Winter evening chai & flaky khasta tikiya box in Hyderabad",
+      "platform": "LinkedIn",
+      "char_count": 193,
+      "passed": true,
+      "issues": []
+    }
+  ]
+}
