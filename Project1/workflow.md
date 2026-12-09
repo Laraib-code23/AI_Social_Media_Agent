@@ -59,4 +59,4 @@ To keep daily operations simple for non-technical bakers without editing prompts
 
 ## Demo Video
 
-- Link: 
+- Link: https://www.loom.com/share/dba5632ae84a4ed3ba50b6971503afa4
